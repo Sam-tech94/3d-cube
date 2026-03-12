@@ -1,0 +1,75 @@
+:root {
+  --size: 200px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+  font-family: sans-serif;
+  color: white;
+}
+
+.scene {
+  width: var(--size);
+  height: var(--size);
+  perspective: 900px;
+}
+
+.cube {
+  width: var(--size);
+  height: var(--size);
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(-20deg) rotateY(30deg);
+  cursor: grab;
+}
+
+.face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  border: 2px solid white;
+}
+
+.front {
+  background: #ff4d4d;
+  transform: rotateY(0) translateZ(100px);
+}
+
+.back {
+  background: #2ecc71;
+  transform: rotateY(180deg) translateZ(100px);
+}
+
+.right {
+  background: #f1c40f;
+  transform: rotateY(90deg) translateZ(100px);
+}
+
+.left {
+  background: #1abc9c;
+  transform: rotateY(-90deg) translateZ(100px);
+}
+
+.top {
+  background: #3498db;
+  transform: rotateX(90deg) translateZ(100px);
+}
+
+.bottom {
+  background: #9b59b6;
+  transform: rotateX(-90deg) translateZ(100px);
+}
